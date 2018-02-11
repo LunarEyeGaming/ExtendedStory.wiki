@@ -1,1 +1,3 @@
-### Welcome to the StarboundMods wiki!
+### Welcome to the Extended Story wiki!
+
+
