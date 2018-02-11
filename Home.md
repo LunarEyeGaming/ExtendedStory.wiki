@@ -1,4 +1,4 @@
-### Welcome to the Extended Story wiki!
+# Welcome to the Extended Story wiki!
 
 ## Monsters
 * Boss Monsters
