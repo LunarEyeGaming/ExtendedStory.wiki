@@ -17,6 +17,7 @@
 * Nuclear Wasteland
 * Halloween
 * Holes (Planned)
+* The Supervoid (Planned)
 
 ***
 # Missions
@@ -27,7 +28,7 @@
 * Burning Dimension
 * Completely Frozen Dimension
 * Irradiated Dimension
-* Supervoid
+* The Supervoid(Instance World)
 
 *** 
 # Quests
@@ -37,6 +38,7 @@
 * The Fire Artifact
 * The Ice Artifact
 * The Poison Artifact
+* The Supervoid Eye
 
 ***
 # Miscellaneous Items
