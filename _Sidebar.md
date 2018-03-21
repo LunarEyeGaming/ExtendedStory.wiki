@@ -15,6 +15,7 @@
 * Burning World
 * Permafrost
 * Nuclear Wasteland
+* Halloween
 * Holes (Planned)
 
 ***
@@ -36,3 +37,8 @@
 * The Fire Artifact
 * The Ice Artifact
 * The Poison Artifact
+
+***
+# Miscellaneous Items
+* Crafting Materials
+* Tiles
