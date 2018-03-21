@@ -1,5 +1,5 @@
 # Monsters
-* Boss Monsters
+* [Boss Monsters](https://github.com/LunarEyeGaming/ExtendedStory/wiki/Boss-Monsters)
 * Biome Monsters
 
 ***
