@@ -5,6 +5,7 @@
 ## Seed of Ruin (Unreleased)
 The Seed of Ruin is a boss that is encountered in the Infected World mission.
 ![](https://steamuserimages-a.akamaihd.net/ugc/924800625826652446/4755FDD54B2C9D3E640775177CEDD42A8A46A68A/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C637%3A358&composite-to=*,*%7C637%3A358&background-color=black)
+* _Note: This is a placeholder image. This image will be replaced the next time this repo is committed._
 ### Loot:
 Unique Weapons
 ### Attacks:
