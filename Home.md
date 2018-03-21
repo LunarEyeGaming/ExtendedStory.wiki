@@ -1,6 +1,6 @@
 # Welcome to the Extended Story wiki!
 
-If you see any bugs or crashes, open an issue regarding that bug or crash.
+If you see any bugs or crashes, open an issue regarding that bug or crash. This wiki is a major work-in-progress, so if you want to help work on this wiki(unknown if it even is possible), feel free to do so.
 
 ## Monsters
 * Boss Monsters
