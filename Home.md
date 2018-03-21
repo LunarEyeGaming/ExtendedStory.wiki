@@ -25,3 +25,12 @@ If you see any bugs or crashes, open an issue regarding that bug or crash. This 
 * Quests
 * Tiles
 
+## Missions
+* Breached Infection
+* The Final Act / The Novabot Facility
+* The Electric Artifact
+* The Fire Artifact
+* The Ice Artifact
+* The Poison Artifact
+* The Supervoid Eye
+
