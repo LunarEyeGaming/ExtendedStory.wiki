@@ -15,6 +15,7 @@ Unique Weapons
 * (<80% Health) Portal Spawn: Opens up a portal that spawns 3 portal projectiles. Each portal projectile will summon any unique monster.
 * (<60% Health) Bullet Hell: Charges up a circle bullet hell attack. Shoots red projectiles.
 * (<40% Health) Supervoid Bomb: The eye becomes a mini supervoid eye and shoots a supervoid bomb at the player.
+* **P** = Before or after each eye attack
 
 
 ***
